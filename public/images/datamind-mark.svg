@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">DataMind</title>
+  <rect width="128" height="128" rx="28" fill="#06142f"/>
+  <path fill="#fff" fill-rule="evenodd" d="M35 34h29c22 0 39 17 39 38S86 110 64 110H35V63l13 8v24h16c13 0 24-10 24-23S77 49 64 49H35V34Zm0 29V52l13 8v11L35 63Z"/>
+</svg>

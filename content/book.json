@@ -1,0 +1,754 @@
+{
+  "meta": {
+    "id": "datamind",
+    "company": "Dornica Advanced Technology",
+    "companyFa": "شرکت توسعه فناوری پیشرفته درنیکا",
+    "companyShort": "DORNICA",
+    "product": "DataMind Suite",
+    "title": "AI-Powered Data Intelligence & Analytics",
+    "subtitle": "From Natural Language to Trusted Data Insights",
+    "version": "Product Book · 2026",
+    "accent": "#365BE9"
+  },
+  "chapters": [
+    { "id": "problem", "number": "01", "title": "The Problem", "eyebrow": "THE DATA GAP" },
+    {
+      "id": "approach",
+      "number": "02",
+      "title": "The DataMind Approach",
+      "eyebrow": "FROM QUESTION TO INSIGHT"
+    },
+    {
+      "id": "thinking",
+      "number": "03",
+      "title": "How DataMind Thinks",
+      "eyebrow": "INTENT & MEANING"
+    },
+    {
+      "id": "rag",
+      "number": "04",
+      "title": "The RAG Intelligence Layer",
+      "eyebrow": "GROUNDED CONTEXT"
+    },
+    {
+      "id": "sql",
+      "number": "05",
+      "title": "From Natural Language to SQL",
+      "eyebrow": "CONTROLLED GENERATION"
+    },
+    {
+      "id": "metabase",
+      "number": "06",
+      "title": "DataMind + Metabase",
+      "eyebrow": "FIRST CONNECTOR"
+    },
+    {
+      "id": "direct",
+      "number": "07",
+      "title": "Direct Database Insights",
+      "eyebrow": "OPTIONAL CAPABILITY"
+    },
+    {
+      "id": "security",
+      "number": "08",
+      "title": "Security & Governance",
+      "eyebrow": "TRUST BY DESIGN"
+    },
+    {
+      "id": "architecture",
+      "number": "09",
+      "title": "The Architecture",
+      "eyebrow": "MODULAR INTELLIGENCE"
+    },
+    {
+      "id": "deployment",
+      "number": "10",
+      "title": "Model & Deployment",
+      "eyebrow": "PROVIDER-AGNOSTIC"
+    },
+    { "id": "people", "number": "11", "title": "People & Use Cases", "eyebrow": "VALUE BY ROLE" }
+  ],
+  "pages": [
+    {
+      "id": "cover",
+      "type": "cover",
+      "title": "DataMind Suite",
+      "subtitle": "AI-Powered Data Intelligence & Analytics",
+      "tagline": "From Natural Language to Trusted Data Insights",
+      "version": "Dornica Advanced Technology",
+      "visual": "LANGUAGE → AI → DATA → INSIGHT"
+    },
+    {
+      "id": "opening",
+      "type": "opening",
+      "eyebrow": "OPENING STATEMENT",
+      "title": "From Questions to Intelligence",
+      "lead": "Data is everywhere, but meaningful answers are not always easy to obtain.",
+      "body": [
+        "DataMind Suite bridges the gap between natural-language questions and trusted analytical results. It creates a governed intelligence layer between users and organizational data-without requiring SQL, schema, join, metric, or BI-tool knowledge.",
+        "The goal is not simply to generate SQL. The goal is to transform a question into a reliable, explainable, validated, and actionable data insight."
+      ]
+    },
+    {
+      "id": "what-is-datamind",
+      "type": "features-grid",
+      "title": "What is DataMind Suite?",
+      "lead": "An in-house AI analytics suite for asking questions about configured organizational data in Persian, English, or mixed language.",
+      "features": [
+        {
+          "name": "Understand",
+          "text": "Understands intent and retrieves relevant schema and business context."
+        },
+        {
+          "name": "Generate",
+          "text": "Generates and validates SQL, then recommends visualizations."
+        },
+        { "name": "Create", "text": "Creates Metabase questions/cards and proposes dashboards." },
+        {
+          "name": "Govern",
+          "text": "Optionally produces direct insights with auditability and governance."
+        }
+      ]
+    },
+    { "id": "contents", "type": "toc", "title": "Contents" },
+    {
+      "id": "the-data-gap",
+      "type": "flow",
+      "chapterId": "problem",
+      "title": "The Data Gap",
+      "lead": "Organizations already have data. The problem is the distance between a business question and a trusted insight.",
+      "steps": ["Business Question", "Database Structure", "SQL", "BI Tool", "Insight"]
+    },
+    {
+      "id": "traditional-bi",
+      "type": "timeline",
+      "chapterId": "problem",
+      "title": "Why Traditional BI Is Not Enough",
+      "items": [
+        { "title": "Schema discovery", "text": "Users must find the correct tables and columns." },
+        {
+          "title": "SQL & joins",
+          "text": "SQL knowledge, correct joins, and debugging create friction."
+        },
+        {
+          "title": "Business meaning",
+          "text": "Terminology and fragmented metric definitions may not match the schema."
+        },
+        {
+          "title": "Delivery",
+          "text": "Chart and dashboard creation adds overhead before insight arrives."
+        }
+      ]
+    },
+    {
+      "id": "generic-llms",
+      "type": "comparison",
+      "chapterId": "problem",
+      "title": "Why Generic LLMs Are Not Enough",
+      "leftTitle": "Uncontrolled risks",
+      "left": [
+        "Hallucinated columns or tables",
+        "Misunderstood definitions",
+        "Ignored permissions",
+        "Sensitive schema exposure",
+        "Uncontrolled SQL execution"
+      ],
+      "rightTitle": "DataMind principle",
+      "right": [
+        "The model reasons and generates",
+        "Controlled components govern retrieval",
+        "SQL is validated before execution",
+        "Policies remain authoritative"
+      ]
+    },
+    {
+      "id": "core-idea",
+      "type": "flow",
+      "chapterId": "approach",
+      "title": "Ask in Natural Language. Work with Real Data.",
+      "lead": "Users should not need table names, column names, SQL syntax, join paths, or Metabase implementation details.",
+      "steps": [
+        "Natural Language",
+        "Context",
+        "Reasoning",
+        "Validation",
+        "Controlled Execution",
+        "Insight"
+      ]
+    },
+    {
+      "id": "question-to-insight",
+      "type": "flow",
+      "chapterId": "approach",
+      "title": "From Question to Insight",
+      "steps": [
+        "User Question",
+        "Intent",
+        "RAG / Context",
+        "Model",
+        "SQL",
+        "Validation",
+        "Metabase / Database",
+        "Result",
+        "Insight"
+      ],
+      "notes": [
+        "Intent identifies the outcome.",
+        "RAG supplies organizational context.",
+        "Validation governs SQL.",
+        "Results become grounded insight."
+      ]
+    },
+    {
+      "id": "multilingual",
+      "type": "specification",
+      "chapterId": "approach",
+      "title": "Persian, English, and Mixed Language",
+      "lead": "Persian is a first-class product requirement.",
+      "quote": "«نمودار فروش ماهانه استان تهران در ۱۲ ماه گذشته را بساز»",
+      "rows": [
+        {
+          "label": "فروش / revenue",
+          "value": "Mapped through the glossary to an approved metric."
+        },
+        { "label": "استان / province", "value": "Resolved against relevant schema entities." },
+        {
+          "label": "مشتری / customer",
+          "value": "Persian and English coexist in one knowledge layer."
+        }
+      ]
+    },
+    {
+      "id": "intent-understanding",
+      "type": "features-grid",
+      "chapterId": "thinking",
+      "title": "Intent Understanding",
+      "lead": "«فروش ماهانه هر استان را در شش ماه گذشته نشان بده» → Create analytical question",
+      "features": [
+        { "name": "Analytical question", "text": "Answer a data question." },
+        { "name": "SQL generation", "text": "Generate explainable analytical SQL." },
+        { "name": "Chart or dashboard", "text": "Create a chart or propose a dashboard." },
+        { "name": "Explain or correct", "text": "Explain or correct a query within limits." }
+      ]
+    },
+    {
+      "id": "clarification",
+      "type": "comparison",
+      "chapterId": "thinking",
+      "title": "Clarification Instead of Guessing",
+      "lead": "When the system does not know, it asks.",
+      "leftTitle": "“province” may mean",
+      "left": ["customers.province", "orders.shipping_province"],
+      "rightTitle": "DataMind response",
+      "right": [
+        "Detect multiple valid matches",
+        "Ask a targeted question",
+        "Continue after meaning is clear"
+      ]
+    },
+    {
+      "id": "intent-routing-implemented",
+      "type": "flow",
+      "chapterId": "thinking",
+      "title": "Implemented Intent Routing",
+      "lead": "Routing is deterministic application logic in a one-node LangGraph—not an autonomous agent.",
+      "steps": ["Goal + hint + history", "Explicit workflow?", "Schema question?", "Dashboard keywords?", "Query or follow-up?", "Answer · Query · Dashboard"],
+      "notes": ["Persian and English markers and character variants are normalized.", "Simple schema questions use cached metadata without a model call.", "Actual values require query generation and separate execution."]
+    },
+    {
+      "id": "business-glossary",
+      "type": "table",
+      "chapterId": "thinking",
+      "title": "Business Glossary",
+      "columns": ["Term", "Canonical meaning", "Governed definition"],
+      "rows": [
+        ["فروش", "net_revenue", "orders.total_paid"],
+        ["درآمد", "net_revenue", "Exclude cancelled orders"],
+        ["مشتری فعال", "active_customer", "Successful order in last 30 days"],
+        ["churn", "churned_customer", "No purchase in last 90 days"]
+      ]
+    },
+    {
+      "id": "why-rag",
+      "type": "quote",
+      "chapterId": "rag",
+      "quote": "The model should not rely only on its internal memory. It needs the right organizational context for every request.",
+      "attribution": "DataMind RAG principle"
+    },
+    {
+      "id": "rag-indexing-implemented",
+      "type": "flow",
+      "chapterId": "rag",
+      "title": "Implemented Knowledge Indexing",
+      "lead": "Only approved business knowledge and schema metadata become searchable references.",
+      "steps": ["Approved item?", "Render reference text", "Stable chunks ≤ 3000 chars", "Compare hashes", "Embed changed chunks", "Upsert vectors + scoped metadata", "Activate successful generation"],
+      "notes": ["Unapproved and obsolete chunks are excluded or deleted.", "Unchanged vectors are reused.", "Each Qdrant point records workspace, optional data source, item ID, trust level and content hash."]
+    },
+    {
+      "id": "knowledge-sources",
+      "type": "features-grid",
+      "chapterId": "rag",
+      "title": "What DataMind Knows",
+      "features": [
+        {
+          "name": "Database metadata",
+          "text": "Schemas, tables, columns, types, constraints, PK/FK, and indexes."
+        },
+        {
+          "name": "Metabase knowledge",
+          "text": "Questions, cards, dashboards, metrics, segments, and models."
+        },
+        {
+          "name": "Business knowledge",
+          "text": "Glossary, synonyms, metric definitions, and terminology."
+        },
+        {
+          "name": "Query knowledge",
+          "text": "Approved, corrected, and rejected SQL plus patterns."
+        },
+        {
+          "name": "Policy knowledge",
+          "text": "PII, blocked tables, row constraints, and allowed functions."
+        },
+        { "name": "Schema graph", "text": "Relationships and preferred join paths." }
+      ]
+    },
+    {
+      "id": "retrieval-pipeline",
+      "type": "flow",
+      "chapterId": "rag",
+      "title": "Retrieval Pipeline",
+      "lead": "The whole schema is not dumped into context. Only relevant context is selected.",
+      "steps": [
+        "User Prompt",
+        "Language Normalization",
+        "Entity · Metric · Time · Dimension",
+        "Hybrid Retrieval",
+        "Candidate Ranking",
+        "Compact Context Packet",
+        "Model"
+      ],
+      "branches": ["Vector Search", "Keyword / BM25", "Exact Term Dictionary", "Schema Graph"]
+    },
+    {
+      "id": "rag-retrieval-controls",
+      "type": "specification",
+      "chapterId": "rag",
+      "title": "Retrieval Controls and Trust Boundary",
+      "lead": "Retrieval is scoped, freshness-checked and allowed to fail safely with empty RAG context.",
+      "rows": [
+        { "label": "Scope", "value": "Search within the active workspace and data source." },
+        { "label": "Freshness", "value": "Recheck approval, ready status, generation and hashes." },
+        { "label": "Reranking", "value": "Local formula: vector score, title overlap, trust and source type—not another LLM." },
+        { "label": "Budget", "value": "Select top-k chunks within a fixed character budget." },
+        { "label": "Trust boundary", "value": "Retrieved text is explicitly untrusted reference data." },
+        { "label": "Failure", "value": "Continue with schema and history when retrieval is unavailable." },
+        { "label": "Traceability", "value": "Attach knowledge references to the saved result." }
+      ]
+    },
+    {
+      "id": "schema-graph",
+      "type": "architecture",
+      "chapterId": "rag",
+      "title": "Schema Graph",
+      "nodes": ["orders", "order_items", "products", "customers", "province"],
+      "edges": ["orders → order_items → products", "orders → customers → province"],
+      "description": "DataMind can reason about relationships between tables and relevant join paths-not only search text."
+    },
+    {
+      "id": "sql-generation",
+      "type": "flow",
+      "chapterId": "sql",
+      "title": "SQL Generation",
+      "lead": "PostgreSQL is the recommended initial dialect-not the only future dialect.",
+      "steps": ["Natural Language", "Retrieved Context", "SQL Generation", "SQL Validation"]
+    },
+    {
+      "id": "sql-workflow-implemented",
+      "type": "flow",
+      "chapterId": "sql",
+      "title": "Implemented SQL Workflow",
+      "lead": "The model produces a reviewable proposal; database execution is a separate workflow.",
+      "steps": ["Question or follow-up", "Schema + dialect + history + RAG", "SQL + chart specification", "Pydantic validation", "SQLGlot validation", "One repair attempt", "Row-limit wrapper", "Save for review", "User-triggered execution"],
+      "notes": ["PostgreSQL and SQLite guidance is supported.", "Only one SELECT-family statement is accepted; configured mutations, DDL, INTO and locks are rejected.", "Policy validation cannot prove business correctness or identifier existence."]
+    },
+    {
+      "id": "sql-validation",
+      "type": "comparison",
+      "chapterId": "sql",
+      "title": "SQL Validation",
+      "lead": "Generated SQL is parsed, checked, validated, rewritten when necessary, and checked against schema and security policy.",
+      "leftTitle": "BLOCK",
+      "left": ["INSERT", "UPDATE", "DELETE", "DROP", "ALTER", "TRUNCATE", "CREATE"],
+      "rightTitle": "ALLOW",
+      "right": [
+        "Safe SELECT-style analytics",
+        "Row limits",
+        "Syntax validation",
+        "Optional EXPLAIN",
+        "Bounded corrections"
+      ]
+    },
+    {
+      "id": "error-correction",
+      "type": "flow",
+      "chapterId": "sql",
+      "title": "Bounded Error Correction",
+      "badge": "MAXIMUM TWO CORRECTION ATTEMPTS",
+      "lead": "Correction after SQL or database errors is controlled; retries are not unlimited.",
+      "steps": [
+        "SQL Generated",
+        "Validation",
+        "Execution",
+        "Error?",
+        "Controlled Correction",
+        "Re-validation"
+      ]
+    },
+    {
+      "id": "structured-response",
+      "type": "specification",
+      "chapterId": "sql",
+      "title": "What the User Sees",
+      "lead": "Monthly Sales in Tehran - Last 12 Months",
+      "rows": [
+        { "label": "SQL", "value": "The validated analytical query." },
+        { "label": "Explanation", "value": "A readable account of the query." },
+        { "label": "Assumption", "value": "Sales = Net Paid Amount" },
+        { "label": "Visualization", "value": "Line Chart" },
+        { "label": "Confidence", "value": "Needs Confirmation: Yes" },
+        { "label": "Next Actions", "value": "Review, confirm, or continue." }
+      ]
+    },
+    {
+      "id": "metabase-connector",
+      "type": "flow",
+      "chapterId": "metabase",
+      "title": "DataMind for Metabase",
+      "lead": "Metabase is the first connector. The product identity remains DataMind Suite.",
+      "steps": ["DataMind Suite", "Metabase Connector", "Questions · Cards · Dashboards"]
+    },
+    {
+      "id": "integration-options",
+      "type": "comparison",
+      "chapterId": "metabase",
+      "title": "MCP + REST / Agent APIs",
+      "badge": "ADAPTER APPROACH · ENGINEERING DECISION",
+      "lead": "The PRD does not permanently finalize one integration method.",
+      "leftTitle": "Official Metabase MCP",
+      "left": ["Discoverable tools", "Tool-oriented interaction"],
+      "rightTitle": "REST / Agent APIs",
+      "right": ["Deterministic workflows", "Adapter-based integration"]
+    },
+    {
+      "id": "creating-question",
+      "type": "flow",
+      "chapterId": "metabase",
+      "title": "Creating a Question",
+      "quote": "«فروش ماهانه هر استان را در شش ماه گذشته نشان بده»",
+      "steps": [
+        "Intent Detection",
+        "RAG Retrieval",
+        "SQL Generation",
+        "Validation",
+        "Chart Recommendation",
+        "User Review",
+        "Confirmation",
+        "Metabase Card / Question",
+        "Link + Audit Log"
+      ]
+    },
+    {
+      "id": "creating-dashboard",
+      "type": "flow",
+      "chapterId": "metabase",
+      "title": "Creating a Dashboard",
+      "quote": "Create a sales overview dashboard for management.",
+      "branches": [
+        "Total Revenue",
+        "Monthly Trend",
+        "Top Provinces",
+        "Top Products",
+        "Conversion Rate"
+      ],
+      "steps": [
+        "User / Admin Approval",
+        "SQL per Card",
+        "Validation",
+        "Metabase Cards",
+        "Dashboard",
+        "Audit"
+      ],
+      "badge": "MVP · CONFIRMATION-BASED"
+    },
+    {
+      "id": "dashboard-planning-implemented",
+      "type": "flow",
+      "chapterId": "metabase",
+      "title": "Dashboard Clarification and Planning",
+      "lead": "A stateful session can pause for one essential answer and resume without losing dashboard intent.",
+      "steps": ["Goal + schema + history + RAG", "Assess readiness", "Ask one essential question", "Persist awaiting_input", "Resume session", "Plan 3–6 cards", "Validate every SQL", "Save proposal", "Private draft after approval"],
+      "notes": ["Clarification prioritizes objective, metrics, audience, time range/grain and segmentation.", "Planning proceeds after at most three clarification rounds.", "Structured-output repair happens once; unsafe SQL later fails without an SQL repair loop.", "Metabase publication is a separate action; token exhaustion returns an actionable error."]
+    },
+    {
+      "id": "beyond-metabase",
+      "type": "opening",
+      "chapterId": "direct",
+      "title": "Beyond Metabase",
+      "badge": "OPTIONAL · NOT REQUIRED FOR INITIAL MVP",
+      "lead": "Direct Database Insight Mode lets a user request an immediate insight without first creating a Metabase question.",
+      "body": [
+        "It extends the intelligence layer while retaining controlled retrieval, validation, execution, and auditability."
+      ]
+    },
+    {
+      "id": "direct-access",
+      "type": "flow",
+      "chapterId": "direct",
+      "title": "Controlled Direct Database Access",
+      "lead": "The Data Access Gateway is the only SQL executor. The model never receives raw database credentials.",
+      "steps": [
+        "User",
+        "Assistant API",
+        "RAG Retriever",
+        "Model Router",
+        "SQL Generator",
+        "SQL Validator",
+        "Data Access Gateway",
+        "Read-only Database",
+        "Result Summarizer",
+        "Insight",
+        "Optional Publish to Metabase"
+      ]
+    },
+    {
+      "id": "trusted-insights",
+      "type": "comparison",
+      "chapterId": "direct",
+      "title": "Trusted Direct Insights",
+      "leftTitle": "FACT",
+      "left": ["Executed result: Revenue = 12.4B", "Numerical claims are grounded in results"],
+      "rightTitle": "MODEL INTERPRETATION",
+      "right": [
+        "“Revenue increased versus the previous period.”",
+        "Never invent numbers absent from results"
+      ]
+    },
+    {
+      "id": "insights-workflow-implemented",
+      "type": "flow",
+      "chapterId": "direct",
+      "title": "Insights After Execution",
+      "lead": "Insight generation is separate from SQL writing and only uses successful saved results.",
+      "steps": ["Saved results or snapshots", "Local statistical profiles", "Chart context + limitations", "AI interpretation", "Save insight + input signature", "Display with artifact"],
+      "notes": ["At least one successful query artifact or dashboard snapshot is required.", "Raw result rows are not added to conversation context.", "The signature records exactly which stored results the insight describes, including capped or missing inputs."]
+    },
+    {
+      "id": "security-by-design",
+      "type": "features-grid",
+      "chapterId": "security",
+      "title": "Security by Design",
+      "lead": "The LLM should never become an uncontrolled execution authority.",
+      "features": [
+        { "name": "Access", "text": "Read-only database access and RBAC." },
+        { "name": "Permissions", "text": "Permission-aware operations and allowlists." },
+        { "name": "Protection", "text": "Denylists, PII protection, and blocked columns." },
+        { "name": "Control", "text": "Approval workflows and audit logs." }
+      ]
+    },
+    {
+      "id": "auditability",
+      "type": "flow",
+      "chapterId": "security",
+      "title": "Auditability",
+      "steps": [
+        "User",
+        "Prompt",
+        "Retrieved Context IDs",
+        "Model",
+        "Generated SQL",
+        "Validation Result",
+        "Final SQL",
+        "User Action",
+        "Metabase Object ID"
+      ],
+      "notes": [
+        "Track model and latency.",
+        "Track failures and correction attempts.",
+        "Track feedback.",
+        "Every SQL must be traceable."
+      ]
+    },
+    {
+      "id": "high-level-architecture",
+      "type": "architecture",
+      "chapterId": "architecture",
+      "title": "High-Level Architecture",
+      "badge": "PROPOSED · CANDIDATE TECHNOLOGIES",
+      "groups": [
+        { "title": "Experience", "items": ["User", "Metabase UI", "Assistant UI"] },
+        {
+          "title": "DataMind Backend / Orchestrator",
+          "items": [
+            "Auth & RBAC",
+            "Intent Router",
+            "RAG Retriever",
+            "Prompt Builder",
+            "Model Router",
+            "SQL Validator",
+            "Agent Tool Controller",
+            "Audit Logger"
+          ]
+        },
+        {
+          "title": "Model Providers",
+          "items": ["Ollama / llama.cpp", "vLLM / TGI", "OpenAI-compatible API"]
+        },
+        { "title": "RAG Store", "items": ["Vector DB", "Metadata DB", "Schema Graph"] },
+        { "title": "Metabase Adapter", "items": ["MCP", "REST / Agent APIs"] },
+        { "title": "Client Databases", "items": ["Read-only access"] }
+      ]
+    },
+    {
+      "id": "pipeline-role-boundaries",
+      "type": "features-grid",
+      "chapterId": "architecture",
+      "title": "Pipeline Roles—Not Autonomous Agents",
+      "lead": "Each role is a bounded responsibility implemented by application code, a model call, or both.",
+      "features": [
+        { "name": "Session coordinator", "text": "Loads context, routes work, persists results and reports progress." },
+        { "name": "Intent router", "text": "Uses deterministic rules in a one-node LangGraph." },
+        { "name": "Knowledge indexer", "text": "Embeds only changed, approved chunks." },
+        { "name": "RAG retriever", "text": "Finds current and scoped references." },
+        { "name": "Answer role", "text": "Uses cached schema or a contextual model response." },
+        { "name": "SQL writer", "text": "Returns one query proposal and visualization." },
+        { "name": "Dashboard roles", "text": "Clarify one missing need, then plan complementary cards." },
+        { "name": "SQL validator", "text": "Applies implemented policy with SQLGlot and application code." },
+        { "name": "Insight role", "text": "Interprets locally profiled saved results." }
+      ]
+    },
+    {
+      "id": "shared-context-state",
+      "type": "specification",
+      "chapterId": "architecture",
+      "title": "Shared Context and Durable State",
+      "rows": [
+        { "label": "Generation context", "value": "Cached schema, limited recent conversation, applicable prior proposals and retrieved knowledge." },
+        { "label": "Excluded context", "value": "The session runner does not add raw query-result rows to conversation history." },
+        { "label": "Insight input", "value": "Statistics derived from saved results, not unsupported model memory." },
+        { "label": "Session states", "value": "queued → running → ready, awaiting_input or failed." },
+        { "label": "Persistence", "value": "Messages, results, artifacts and events form durable state." },
+        { "label": "Progress", "value": "SSE reports execution progress to the client." },
+        { "label": "Resume", "value": "Clarification resumes the same session and preserves dashboard intent." }
+      ]
+    },
+    {
+      "id": "core-services",
+      "type": "features-grid",
+      "chapterId": "architecture",
+      "title": "Core Services",
+      "badge": "ARCHITECTURAL ROLES",
+      "features": [
+        { "name": "Assistant API", "text": "Coordinates assistant requests." },
+        { "name": "Model Router", "text": "Selects a provider via abstraction." },
+        { "name": "RAG Indexer", "text": "Builds searchable context." },
+        { "name": "Vector Store", "text": "Candidate semantic retrieval technology." },
+        { "name": "Metadata DB", "text": "Stores structured metadata." },
+        { "name": "SQL Validator", "text": "Controls SQL safety and correctness." },
+        { "name": "Metabase Adapter", "text": "Encapsulates MCP and APIs." },
+        { "name": "Queue Worker", "text": "Supports asynchronous work." },
+        { "name": "Observability", "text": "Makes behavior measurable." },
+        { "name": "Data Access Gateway", "text": "Controlled execution boundary." },
+        { "name": "Insight Generator", "text": "Summarizes grounded results." },
+        { "name": "Connector Registry", "text": "Supports modular expansion." }
+      ]
+    },
+    {
+      "id": "model-agnostic",
+      "type": "comparison",
+      "chapterId": "deployment",
+      "title": "Model-Agnostic Intelligence",
+      "lead": "DataMind is not tied to one LLM. Provider abstraction is mandatory.",
+      "leftTitle": "Deployment options",
+      "left": ["CPU Local", "GPU Local", "Hybrid Private", "External API"],
+      "rightTitle": "Decision dimensions",
+      "right": ["Privacy", "Performance", "Cost", "Model quality", "Infrastructure"]
+    },
+    {
+      "id": "deployment-modes",
+      "type": "features-grid",
+      "chapterId": "deployment",
+      "title": "Deployment Modes",
+      "features": [
+        { "name": "LOCAL CPU", "text": "Strict privacy, low concurrency, no GPU." },
+        { "name": "LOCAL GPU", "text": "High-security clients, larger models, better latency." },
+        {
+          "name": "HYBRID",
+          "text": "Local connector, RAG, validation, and Metabase; private model inference."
+        },
+        { "name": "API", "text": "External model through the abstraction layer." },
+        { "name": "Direct DB Insight Add-on", "text": "Optional controlled direct-insight module." }
+      ]
+    },
+    {
+      "id": "benchmarking",
+      "type": "specification",
+      "chapterId": "deployment",
+      "title": "Benchmarking Intelligence",
+      "badge": "REQUIRED BEFORE FINAL MODEL SELECTION",
+      "rows": [
+        {
+          "label": "Quality",
+          "value": "Execution correctness, schema linking, SQL validity, unsafe-query rejection, clarification quality, dashboard generation."
+        },
+        { "label": "Operations", "value": "Latency and cost; report p50, p90, and p95." },
+        { "label": "MVP target", "value": "100 questions." },
+        { "label": "Before production pilot", "value": "300+ questions." },
+        { "label": "CPU concurrency", "value": "Benchmark 1, 2, and 4 concurrent requests." }
+      ]
+    },
+    {
+      "id": "personas",
+      "type": "persona",
+      "chapterId": "people",
+      "title": "Who Uses DataMind?",
+      "people": [
+        { "name": "Business User", "text": "Asks questions without SQL or schema knowledge." },
+        { "name": "Data Analyst", "text": "Accelerates governed query work." },
+        { "name": "BI Admin", "text": "Reviews Metabase questions and dashboards." },
+        { "name": "Data Engineer", "text": "Curates metadata and access paths." },
+        { "name": "System Admin", "text": "Controls deployment, permissions, and observability." }
+      ]
+    },
+    {
+      "id": "future",
+      "type": "timeline",
+      "chapterId": "people",
+      "title": "The Future of DataMind",
+      "badge": "FUTURE DIRECTION · NOT IMPLEMENTED CLAIMS",
+      "lead": "A modular intelligence layer-not a product permanently bound to one BI tool.",
+      "items": [
+        { "title": "Today", "text": "DataMind Suite → Metabase Connector" },
+        {
+          "title": "Expansion",
+          "text": "Additional BI tools and optional Direct Database Insight."
+        },
+        {
+          "title": "Knowledge ecosystem",
+          "text": "Semantic layers, data catalogs, and warehouses."
+        },
+        {
+          "title": "Enterprise extensibility",
+          "text": "Enterprise application slots through modular connectors."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "type": "closing",
+      "title": "Ask your data.\nUnderstand your business.\nAct with confidence.",
+      "subtitle": "Dornica Advanced Technology",
+      "cta": "DataMind Suite"
+    }
+  ]
+}

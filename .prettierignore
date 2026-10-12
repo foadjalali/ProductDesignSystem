@@ -1,0 +1,10 @@
+node_modules
+.next
+.next-dev
+dist
+build
+coverage
+*.tsbuildinfo
+package-lock.json
+public/**/*.svg
+public/templates/**

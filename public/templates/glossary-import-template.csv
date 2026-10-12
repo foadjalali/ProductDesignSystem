@@ -1,0 +1,3 @@
+Name,Definition,Formula
+Revenue,Total value of completed orders.,SUM(orders.total)
+Customer,A person who has placed at least one order.,

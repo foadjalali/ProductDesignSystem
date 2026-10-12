@@ -1,0 +1,25 @@
+:root {
+  --font-ui-latin: Inter, Arial, sans-serif;
+  --font-ui-fa: 'Vazirmatn', Tahoma, sans-serif;
+  --text-page: 30px;
+  --leading-page: 38px;
+  --weight-page: 700;
+  --text-section: 20px;
+  --leading-section: 28px;
+  --weight-section: 600;
+  --text-card: 16px;
+  --leading-card: 24px;
+  --weight-card: 600;
+  --text-body: 14px;
+  --leading-body: 22px;
+  --weight-body: 400;
+  --text-label: 13px;
+  --leading-label: 20px;
+  --weight-label: 500;
+  --text-caption: 12px;
+  --leading-caption: 18px;
+  --weight-caption: 400;
+}
+[lang='fa'] {
+  font-family: var(--font-ui-fa);
+}

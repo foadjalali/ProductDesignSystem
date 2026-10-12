@@ -1,0 +1,138 @@
+.ds-app > div[id^='dmermaid-'],
+body > div[id^='dmermaid-'],
+body > iframe[id^='imermaid-'] {
+  position: fixed !important;
+  inset: auto auto 100vh 100vw !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
+.mermaid-doc {
+  margin: 24px 0 0;
+  overflow: hidden;
+  border: 1px solid var(--ds-line);
+  border-radius: 10px;
+  background: var(--ds-surface);
+}
+.mermaid-doc > header {
+  min-height: 58px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 1px solid var(--ds-line);
+}
+.mermaid-doc > header span {
+  flex: none;
+  padding: 4px 7px;
+  border: 1px solid color-mix(in srgb, var(--ds-primary) 44%, transparent);
+  border-radius: 5px;
+  color: var(--ds-primary);
+  font-size: var(--text-caption);
+  font-weight: 600;
+  line-height: var(--leading-caption);
+  text-transform: uppercase;
+}
+.mermaid-doc > header h3 {
+  margin: 0;
+  color: var(--ds-ink);
+  font-size: var(--text-card);
+  font-weight: 600;
+  line-height: var(--leading-card);
+}
+.mermaid-scroll {
+  width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-inline: contain;
+  padding: 24px;
+  background-image:
+    linear-gradient(#71839a1a 1px, transparent 1px),
+    linear-gradient(90deg, #71839a1a 1px, transparent 1px);
+  background-size: 24px 24px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--ds-line) transparent;
+}
+.mermaid-svg {
+  width: max-content;
+  min-width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.mermaid-svg svg {
+  display: block;
+  width: auto !important;
+  height: auto !important;
+  max-width: none !important;
+  margin: 0 auto;
+}
+.mermaid-sequence .mermaid-svg {
+  min-width: 1180px;
+}
+.mermaid-sequence .mermaid-svg svg {
+  max-height: 760px !important;
+}
+.mermaid-flowchart .mermaid-svg {
+  min-width: 980px;
+}
+.mermaid-flowchart .mermaid-svg svg,
+.mermaid-state .mermaid-svg svg {
+  max-height: 680px !important;
+}
+.mermaid-state .mermaid-svg {
+  min-width: 900px;
+}
+.mermaid-journey .mermaid-svg {
+  min-width: 1040px;
+}
+.mermaid-journey .mermaid-svg svg {
+  max-height: 500px !important;
+}
+.mermaid-doc figcaption {
+  margin: 0;
+  padding: 10px 16px;
+  border-top: 1px solid var(--ds-line);
+  color: var(--ds-muted);
+  font-size: var(--text-caption);
+  line-height: var(--leading-caption);
+}
+.mermaid-loading,
+.mermaid-error {
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--ds-muted);
+  font-size: var(--text-body);
+}
+.mermaid-loading svg {
+  width: 18px;
+  height: 18px;
+  animation: mermaid-spin 0.8s linear infinite;
+}
+.mermaid-error {
+  color: var(--ds-danger, #ef6a6a);
+}
+@keyframes mermaid-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (max-width: 760px) {
+  .mermaid-doc {
+    margin-top: 20px;
+  }
+  .mermaid-doc > header {
+    padding: 10px 12px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .mermaid-scroll {
+    padding: 14px;
+    background-size: 20px 20px;
+  }
+  .mermaid-doc figcaption {
+    padding: 9px 12px;
+  }
+}
