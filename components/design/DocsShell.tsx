@@ -12,7 +12,7 @@ export default function DocsShell({
   children,
 }: {
   groups: DocsGroup[];
-  section: 'ui-kit' | 'ui-ux-document';
+  section: 'ui-kit';
   children: ReactNode;
 }) {
   const [open, setOpen] = useState(false);

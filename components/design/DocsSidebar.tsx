@@ -1,6 +1,6 @@
 'use client';
 
-import { Boxes, BookOpen, X } from 'lucide-react';
+import { Boxes, X } from 'lucide-react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
@@ -13,7 +13,7 @@ export default function DocsSidebar({
   onClose,
 }: {
   groups: DocsGroup[];
-  section: 'ui-kit' | 'ui-ux-document';
+  section: 'ui-kit';
   open: boolean;
   onClose: () => void;
 }) {
@@ -50,14 +50,6 @@ export default function DocsSidebar({
           >
             <Boxes size={16} />
             UI Kit
-          </Link>
-          <Link
-            className={section === 'ui-ux-document' ? 'active' : ''}
-            href="/ui-ux-document"
-            onClick={rememberPosition}
-          >
-            <BookOpen size={16} />
-            UI/UX Document
           </Link>
         </div>
         {groups.map((group) => (
