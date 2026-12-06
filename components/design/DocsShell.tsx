@@ -17,7 +17,7 @@ export default function DocsShell({
 }) {
   const [open, setOpen] = useState(false);
   useEffect(() => {
-    const saved = localStorage.getItem('datamind-theme');
+    const saved = localStorage.getItem('ui-kit-theme');
     document.documentElement.dataset.theme = saved === 'light' ? 'light' : 'dark';
   }, []);
   return (

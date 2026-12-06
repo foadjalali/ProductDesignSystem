@@ -6,13 +6,13 @@ export default function Home() {
   return (
     <main className="ds-landing">
       <nav>
-        <Image className="ds-brand-mark" src="/images/datamind-mark.svg" alt="DataMind" width={34} height={34} priority />
-        <span>DataMind Design System</span>
+        <Image className="ds-brand-mark" src="/images/product-mark.svg" alt="Design System" width={34} height={34} priority />
+        <span>Product Design System</span>
       </nav>
       <section className="ds-hero">
         <p>DESIGN.DORNICATECH.IR</p>
         <h1>
-          DataMind
+          Product UI
           <br />
           Design System
         </h1>

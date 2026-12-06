@@ -34,7 +34,7 @@ export const uiKitNavigation: DocsGroup[] = [
         'Pagination',
         'Navigate long data sets with clear current, previous, next and overflow states.',
       ),
-      item('brand-logo', 'Brand Logo', 'The approved DataMind product mark and lockup.'),
+      item('brand-logo', 'Brand Logo', 'Approved product mark and lockup usage.'),
       item('button', 'Button', 'Actions, hierarchy and loading behavior.'),
       item('input', 'Input', 'Text entry with labels, help and validation.'),
       item('select', 'Select', 'Single and multi-value selection patterns.'),
@@ -107,40 +107,40 @@ export const uiKitNavigation: DocsGroup[] = [
       {
         ...item(
           'settings-redesign',
-          'Settings Redesign',
-          'A production page redesigned with DataMind UI Kit spacing, hierarchy and components.',
+          'Settings Pattern',
+          'A general settings page built with the documented components and tokens.',
         ),
         href: '/ui-kit/examples/settings',
       },
       {
         ...item(
           'data-management-redesign',
-          'Data Management',
-          'A unified workspace for tables, business knowledge and governed metrics.',
+          'List Pattern',
+          'A product-neutral searchable and paginated data list.',
         ),
         href: '/ui-kit/examples/data-management',
       },
       {
         ...item(
           'system-activity-redesign',
-          'System Activity',
-          'A clear operational record of user and system events.',
+          'Single Page Pattern',
+          'A focused detail page for one generic resource.',
         ),
         href: '/ui-kit/examples/system-activity',
       },
       {
         ...item(
           'dashboard-redesign',
-          'Dashboard Spacing Redesign',
-          'The existing AI-generated dashboard structure refined through spacing, typography and visual-density rules.',
+          'Overview Pattern',
+          'A general overview with metrics, trends and progress.',
         ),
         href: '/ui-kit/examples/dashboard',
       },
       {
         ...item(
           'chatbot-redesign',
-          'Chatbot Home Redesign',
-          'A focused chatbot home with an independent sidebar and canonical composer.',
+          'Sidebar Drawer Pattern',
+          'A responsive off-canvas sidebar drawer with open and closed states.',
         ),
         href: '/ui-kit/examples/chatbot',
       },

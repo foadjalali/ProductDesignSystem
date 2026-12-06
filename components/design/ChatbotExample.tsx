@@ -32,7 +32,7 @@ import { SQLPreview } from '@/components/ui/sql-preview';
 import ExampleBreadcrumb from './ExampleBreadcrumb';
 import ExampleLanguageToggle from './ExampleLanguageToggle';
 
-export function DataMindLogo({
+export function ProductLogo({
   compact = false,
   size = 'md',
   inverse = false,
@@ -44,14 +44,14 @@ export function DataMindLogo({
   return (
     <div
       className={`chat-brand ${compact ? 'compact' : ''} size-${size} ${inverse ? 'inverse' : ''}`}
-      aria-label="DataMind Suite"
+      aria-label="Product UI"
     >
       <span className="chat-logo-crop">
-        <img src="/images/datamind-brain.png" alt="" />
+        <img src="/images/product-mark.svg" alt="" />
       </span>
       {!compact && (
         <strong>
-          DataMind <i>Suite</i>
+          Product <i>UI</i>
         </strong>
       )}
     </div>
@@ -75,7 +75,7 @@ export function MessageComposer({
       className={`chat-composer ${compact ? 'compact' : ''}`}
       onSubmit={(event) => event.preventDefault()}
     >
-      <label htmlFor={`chat-message-${compact}`}>Message DataMind</label>
+      <label htmlFor={`chat-message-${compact}`}>Message assistant</label>
       <textarea
         id={`chat-message-${compact}`}
         value={message}
@@ -139,7 +139,7 @@ export function AppSidebar({
       aria-label={persian ? 'ناوبری محصول' : 'Product navigation'}
     >
       <header>
-        <DataMindLogo />
+        <ProductLogo />
         <button onClick={onClose} aria-label="Close sidebar">
           <PanelLeftClose />
         </button>
@@ -388,8 +388,8 @@ export default function ChatbotExample() {
             <MessageComposer persian={persian} />
             <small>
               {persian
-                ? 'DataMind ممکن است اشتباه کند؛ نتایج مهم را بررسی کنید.'
-                : 'DataMind can make mistakes. Validate important results.'}
+                ? 'پاسخ‌های مهم را بررسی کنید.'
+                : 'Review important results.'}
             </small>
           </div>
         </main>
@@ -443,7 +443,7 @@ function ChatbotStateGallery({ persian, guides }: { persian: boolean; guides: bo
         number: '02',
         title: 'Thinking',
         description:
-          'The question is preserved while DataMind communicates progress in plain language.',
+          'The question remains visible while progress is communicated clearly.',
       },
       {
         state: 'sql',
@@ -530,7 +530,7 @@ function ConversationScreen({
               <section className="conversation-answer">
                 <header>
                   <i>D</i>
-                  <b>DataMind</b>
+                  <b>Assistant</b>
                 </header>
                 {state === 'thinking' ? (
                   <div className="conversation-thinking">

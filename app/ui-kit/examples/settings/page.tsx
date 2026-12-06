@@ -1,11 +1,11 @@
 import DocsShell from '@/components/design/DocsShell';
-import SettingsExample from '@/components/design/SettingsExample';
+import GenericExample from '@/components/design/GenericExample';
 import { uiKitNavigation } from '@/content/design-docs';
 
 export default function SettingsExamplePage() {
   return (
     <DocsShell groups={uiKitNavigation} section="ui-kit">
-      <SettingsExample />
+      <GenericExample kind="settings" />
     </DocsShell>
   );
 }

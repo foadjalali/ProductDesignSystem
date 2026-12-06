@@ -14,7 +14,7 @@ export default function DocsHeader({ onMenu }: { onMenu: () => void }) {
     const next = !dark;
     setDark(next);
     document.documentElement.dataset.theme = next ? 'dark' : 'light';
-    localStorage.setItem('datamind-theme', next ? 'dark' : 'light');
+    localStorage.setItem('ui-kit-theme', next ? 'dark' : 'light');
   };
   return (
     <header className="ds-header">
@@ -26,9 +26,9 @@ export default function DocsHeader({ onMenu }: { onMenu: () => void }) {
         <Menu size={19} />
       </button>
       <Link href="/" className="ds-brand">
-        <Image className="ds-brand-mark" src="/images/datamind-mark.svg" alt="DataMind" width={34} height={34} />
+        <Image className="ds-brand-mark" src="/images/product-mark.svg" alt="Design System" width={34} height={34} />
         <span>
-          <strong>DataMind</strong>
+          <strong>Product UI</strong>
           <small>Design System</small>
         </span>
       </Link>

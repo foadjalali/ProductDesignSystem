@@ -6,7 +6,7 @@ import type { DocsItem } from '@/content/design-docs';
 import UIKitPreview from './UIKitPreview';
 
 const usage: Record<string, string> = {
-  'brand-logo': `import { DataMindLogo } from "@/components/ui/datamind-logo"\n\n// Header\n<DataMindLogo size="sm" />\n\n// Sidebar\n<DataMindLogo size="md" />\n\n// Collapsed navigation\n<DataMindLogo compact size="md" />`,
+  'brand-logo': `import { ProductLogo } from "@/components/ui/product-logo"\n\n// Header\n<ProductLogo size="sm" />\n\n// Sidebar\n<ProductLogo size="md" />\n\n// Collapsed navigation\n<ProductLogo compact size="md" />`,
   'message-composer': `import { MessageComposer } from "@/components/ui/message-composer"\n\n<MessageComposer onSubmit={sendMessage} />`,
   breadcrumb: `import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage, BreadcrumbSeparator } from "@/components/ui/breadcrumb"\n\n<Breadcrumb>\n  <BreadcrumbList>\n    <BreadcrumbItem><BreadcrumbLink href="/">Workspace</BreadcrumbLink></BreadcrumbItem>\n    <BreadcrumbSeparator />\n    <BreadcrumbItem><BreadcrumbPage>Dashboard</BreadcrumbPage></BreadcrumbItem>\n  </BreadcrumbList>\n</Breadcrumb>`,
   pagination: `import { Pagination, PaginationContent, PaginationItem, PaginationLink, PaginationNext, PaginationPrevious } from "@/components/ui/pagination"\n\n<Pagination>\n  <PaginationContent>\n    <PaginationItem><PaginationPrevious disabled={page === 1} /></PaginationItem>\n    <PaginationItem><PaginationLink isActive>3</PaginationLink></PaginationItem>\n    <PaginationItem><PaginationNext disabled={page === pageCount} /></PaginationItem>\n  </PaginationContent>\n</Pagination>`,
@@ -71,7 +71,7 @@ export default function DocsSection({
       <div className={`ds-preview ds-preview-${index % 4}`}>
         <div className="ds-preview-bar">
           <span>Preview</span>
-          <code>DataMind UI</code>
+          <code>Product UI</code>
         </div>
         {kind === 'kit' ? (
           <UIKitPreview id={item.id} label={item.label} />
@@ -79,7 +79,7 @@ export default function DocsSection({
           <>
             <div className="ds-flow-node">User intent</div>
             <span className="ds-flow-line" />
-            <div className="ds-flow-node accent">DataMind</div>
+            <div className="ds-flow-node accent">Product</div>
             <span className="ds-flow-line" />
             <div className="ds-flow-node">Trusted result</div>
           </>

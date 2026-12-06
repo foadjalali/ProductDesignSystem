@@ -8,11 +8,10 @@ export default function UIKitPage() {
   return (
     <DocsShell groups={uiKitNavigation} section="ui-kit">
       <header className="ds-doc-intro">
-        <span>DATAMIND DESIGN SYSTEM / 01</span>
+        <span>PRODUCT DESIGN SYSTEM / 01</span>
         <h1>UI Kit</h1>
         <p>
-          A shared visual language for building consistent, trustworthy and scalable DataMind
-          experiences.
+          Reusable tokens, components and patterns for consistent product experiences.
         </p>
         <aside className="ds-reference-note">
           <strong>Reference only - do not import from this documentation project.</strong>

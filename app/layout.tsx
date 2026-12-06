@@ -1,13 +1,11 @@
 import type { Metadata } from 'next';
 import './globals.css';
 export const metadata: Metadata = {
-  title: 'DataMind Suite - AI-Powered Data Intelligence',
-  description:
-    'DataMind Suite is an in-house AI analytics suite that transforms natural-language questions into validated, governed and actionable data insights.',
+  title: 'Product Design System',
+  description: 'A reusable product design system and UI pattern library.',
   openGraph: {
-    title: 'DataMind Suite - AI-Powered Data Intelligence',
-    description:
-      'From natural-language questions to validated, governed and actionable data insights.',
+    title: 'Product Design System',
+    description: 'Reusable components, tokens and page patterns.',
     type: 'website',
   },
 };

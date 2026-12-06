@@ -1,11 +1,11 @@
-import DashboardExample from '@/components/design/DashboardExample';
+import GenericExample from '@/components/design/GenericExample';
 import DocsShell from '@/components/design/DocsShell';
 import { uiKitNavigation } from '@/content/design-docs';
 
 export default function DashboardExamplePage() {
   return (
     <DocsShell groups={uiKitNavigation} section="ui-kit">
-      <DashboardExample />
+      <GenericExample kind="overview" />
     </DocsShell>
   );
 }

@@ -41,10 +41,17 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
 import { SQLPreview } from '@/components/ui/sql-preview';
 import { useState } from 'react';
 import colors from 'tailwindcss/colors';
-import { DataMindLogo, MessageComposer } from './ChatbotExample';
+import { ProductLogo, MessageComposer } from './ChatbotExample';
 import ChartsPreview from './ChartsPreview';
 
-const tokens = ['#365BE9', '#111827', '#F8FAFC', '#64748B'];
+const tokens = [
+  { label: 'Light primary', color: '#7C3AED' },
+  { label: 'Light accent', color: '#059669' },
+  { label: 'Light soft', color: '#F3E8FF' },
+  { label: 'Dark primary', color: '#A78BFA' },
+  { label: 'Dark accent', color: '#34D399' },
+  { label: 'Dark soft', color: '#2E1A47' },
+];
 const paletteNames = [
   'slate',
   'gray',
@@ -91,23 +98,23 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
           </header>
           <div>
             <span>
-              <DataMindLogo compact size="sm" />
+              <ProductLogo compact size="sm" />
               <small>Mark · 24px</small>
             </span>
             <span>
-              <DataMindLogo compact size="md" />
+              <ProductLogo compact size="md" />
               <small>Mark · 32px</small>
             </span>
             <span>
-              <DataMindLogo compact size="lg" />
+              <ProductLogo compact size="lg" />
               <small>Mark · 40px</small>
             </span>
             <span>
-              <DataMindLogo size="sm" />
+              <ProductLogo size="sm" />
               <small>Lockup · compact</small>
             </span>
             <span>
-              <DataMindLogo size="md" />
+              <ProductLogo size="md" />
               <small>Lockup · default</small>
             </span>
           </div>
@@ -118,12 +125,12 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
             <small>Keep the mark left-aligned and vertically centered.</small>
           </header>
           <div className="ui-logo-header">
-            <DataMindLogo size="sm" />
+            <ProductLogo size="sm" />
             <span>Workspace</span>
             <button>Help</button>
           </div>
           <div className="ui-logo-sidebar">
-            <DataMindLogo size="md" />
+            <ProductLogo size="md" />
             <button>
               <PanelLeftClose />
             </button>
@@ -144,14 +151,14 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
     return (
       <div className="ui-colors">
         <div className="ui-swatches">
-          {tokens.map((color, i) => (
+          {tokens.map(({ color, label }) => (
             <button
               key={color}
               onClick={() => navigator.clipboard.writeText(color)}
               title={`Copy ${color}`}
             >
               <i style={{ background: color }} />
-              <b>{['Primary', 'Surface', 'Text', 'Muted'][i]}</b>
+              <b>{label}</b>
               <code>{color}</code>
             </button>
           ))}
@@ -712,7 +719,7 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
       <div className="ui-ai-prompt" dir="rtl">
         <header>
           <Sparkles />
-          <b>پرسش از DataMind</b>
+          <b>پرسش از دستیار</b>
         </header>
         <label>از داده‌های فروش چه چیزی می‌خواهید بدانید؟</label>
         <textarea value={prompt} onChange={(e) => setPrompt(e.target.value)} />
@@ -847,7 +854,7 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
       <div className="ui-error-state">
         <XCircle />
         <div>
-          <b>DataMind couldn’t complete this request</b>
+          <b>The request could not be completed</b>
           <p>The generated query failed validation. No data was executed.</p>
           <span>
             <Button>Try again</Button>
@@ -886,7 +893,7 @@ export default function UIKitPreview({ id, label }: { id: string; label: string 
         </span>
         <div>
           <b>{label}</b>
-          <p>DataMind is analyzing the request against trusted organizational context.</p>
+          <p>The request is being checked against trusted context.</p>
           <code>confidence: 94%</code>
         </div>
       </div>

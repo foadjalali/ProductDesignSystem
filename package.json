@@ -1,5 +1,5 @@
 {
-  "name": "datamind-design-system-ui",
+  "name": "product-design-system-ui",
   "private": true,
   "scripts": {
     "dev": "next dev",
